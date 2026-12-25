@@ -4,3 +4,4 @@ Tectylis technical architecture and routing guides
 ## Guides
 
 - [Smart Split Routing and Adaptive Xray Profiles](./guides/smart-split-routing-and-adaptive-xray-profiles.md)
+- [TLS Handshake Diagnostics in Happ VPN and v2rayNG](./guides/tls-handshake-diagnostics-in-happ-vpn-and-v2rayng.md)
