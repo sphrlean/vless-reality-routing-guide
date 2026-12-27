@@ -6,3 +6,4 @@ Tectylis technical architecture and routing guides
 - [Smart Split Routing and Adaptive Xray Profiles](./guides/smart-split-routing-and-adaptive-xray-profiles.md)
 - [TLS Handshake Diagnostics in Happ VPN and v2rayNG](./guides/tls-handshake-diagnostics-in-happ-vpn-and-v2rayng.md)
 - [HWID Device Limits, Key Rotation, and gRPC Fallback](./guides/hwid-device-limits-key-rotation-and-grpc-fallback.md)
+- [Configuring Low-Ping UDP Split Routing for Desktop Gaming](./guides/configuring-low-ping-udp-split-routing-for-desktop-gaming.md)
