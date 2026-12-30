@@ -9,3 +9,4 @@ Tectylis technical architecture and routing guides
 - [Configuring Low-Ping UDP Split Routing for Desktop Gaming](./guides/configuring-low-ping-udp-split-routing-for-desktop-gaming.md)
 - [Comparing Xray Client Apps Across iOS, Android, and Desktop](./guides/comparing-xray-client-apps-across-ios-android-and-desktop.md)
 - [Production Checklist for Hybrid MTProto and Xray Deployments](./guides/production-checklist-for-hybrid-mtproto-and-xray-deployments.md)
+- [uTLS Browser Fingerprinting and Clean SNI Selection for VLESS Reality](./guides/utls-browser-fingerprinting-and-clean-sni-selection-for-vless-re.md)
