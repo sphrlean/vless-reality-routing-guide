@@ -11,3 +11,4 @@ Tectylis technical architecture and routing guides
 - [Production Checklist for Hybrid MTProto and Xray Deployments](./guides/production-checklist-for-hybrid-mtproto-and-xray-deployments.md)
 - [uTLS Browser Fingerprinting and Clean SNI Selection for VLESS Reality](./guides/utls-browser-fingerprinting-and-clean-sni-selection-for-vless-re.md)
 - [Designing Subscription Delivery and Client Auto-Refresh Workflows](./guides/designing-subscription-delivery-and-client-auto-refresh-workflow.md)
+- [Policy-Based LAN Routing Across MikroTik, OpenWrt, and Asus Gateways](./guides/policy-based-lan-routing-across-mikrotik-openwrt-and-asus-gatewa.md)
