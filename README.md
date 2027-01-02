@@ -12,3 +12,4 @@ Tectylis technical architecture and routing guides
 - [uTLS Browser Fingerprinting and Clean SNI Selection for VLESS Reality](./guides/utls-browser-fingerprinting-and-clean-sni-selection-for-vless-re.md)
 - [Designing Subscription Delivery and Client Auto-Refresh Workflows](./guides/designing-subscription-delivery-and-client-auto-refresh-workflow.md)
 - [Policy-Based LAN Routing Across MikroTik, OpenWrt, and Asus Gateways](./guides/policy-based-lan-routing-across-mikrotik-openwrt-and-asus-gatewa.md)
+- [Configuring Xray Routing for Local NAS, Home Assistant, and LAN Subnets](./guides/configuring-xray-routing-for-local-nas-home-assistant-and-lan-su.md)
